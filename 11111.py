@@ -4,6 +4,15 @@ print('Halalalal')
 
 
 def function_sum(a,b):
+   '''
+    Описание функции
+   :param a:
+   :param b:
+   :return:
+   '''
+
+
+
     return a+b
 
 
